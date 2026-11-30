@@ -1,0 +1,7 @@
+{
+ "elements": 6001215,
+ "bitmap_torch": 0.05107138492166996,
+ "bitmap_torchscript": 0.05133562674745917,
+ "python_torch": 39.10843001678586,
+ "python_torchscript": 33.24297437723726
+}

@@ -1,0 +1,182 @@
+++ dirname tqp/scripts/run_other_benchmarks.sh
++ cd tqp/scripts/../..
++ . .venv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ '[' linux-gnu = cygwin ']'
+++ '[' linux-gnu = msys ']'
+++ export VIRTUAL_ENV=/mnt/nfs/home/youngsok/tqp-claude/.venv
+++ VIRTUAL_ENV=/mnt/nfs/home/youngsok/tqp-claude/.venv
+++ _OLD_VIRTUAL_PATH=/mnt/nfs/home/youngsok/.local/bin:/mnt/nfs/home/youngsok/.local/bin:/mnt/nfs/home/youngsok/.pyenv/plugins/pyenv-virtualenv/shims:/mnt/nfs/home/youngsok/.pyenv/shims:/mnt/nfs/home/youngsok/.pyenv/bin:/mnt/nfs/home/youngsok/tools/cuda-11.0/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis_HLS/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Model_Composer/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/microblaze/lin/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/arm/lin/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/microblaze/linux_toolchain/lin64_le/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch32/lin/gcc-arm-linux-gnueabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch32/lin/gcc-arm-none-eabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch64/lin/aarch64-linux/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch64/lin/aarch64-none/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/armr5/lin/gcc-arm-none-eabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/tps/lnx64/cmake-3.3.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/aietools/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vivado/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//DocNav:/mnt/nfs/home/youngsok/.local/bin:/mnt/nfs/home/youngsok/.local/bin:/mnt/nfs/home/youngsok/.pyenv/plugins/pyenv-virtualenv/shims:/mnt/nfs/home/youngsok/.pyenv/bin:/mnt/nfs/home/youngsok/tools/cuda-11.0/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis_HLS/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Model_Composer/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/microblaze/lin/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/arm/lin/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/microblaze/linux_toolchain/lin64_le/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch32/lin/gcc-arm-linux-gnueabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch32/lin/gcc-arm-none-eabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch64/lin/aarch64-linux/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch64/lin/aarch64-none/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/armr5/lin/gcc-arm-none-eabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/tps/lnx64/cmake-3.3.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/aietools/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vivado/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//DocNav:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ PATH=/mnt/nfs/home/youngsok/tqp-claude/.venv/bin:/mnt/nfs/home/youngsok/.local/bin:/mnt/nfs/home/youngsok/.local/bin:/mnt/nfs/home/youngsok/.pyenv/plugins/pyenv-virtualenv/shims:/mnt/nfs/home/youngsok/.pyenv/shims:/mnt/nfs/home/youngsok/.pyenv/bin:/mnt/nfs/home/youngsok/tools/cuda-11.0/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis_HLS/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Model_Composer/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/microblaze/lin/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/arm/lin/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/microblaze/linux_toolchain/lin64_le/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch32/lin/gcc-arm-linux-gnueabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch32/lin/gcc-arm-none-eabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch64/lin/aarch64-linux/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch64/lin/aarch64-none/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/armr5/lin/gcc-arm-none-eabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/tps/lnx64/cmake-3.3.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/aietools/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vivado/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//DocNav:/mnt/nfs/home/youngsok/.local/bin:/mnt/nfs/home/youngsok/.local/bin:/mnt/nfs/home/youngsok/.pyenv/plugins/pyenv-virtualenv/shims:/mnt/nfs/home/youngsok/.pyenv/bin:/mnt/nfs/home/youngsok/tools/cuda-11.0/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis_HLS/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Model_Composer/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/microblaze/lin/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/arm/lin/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/microblaze/linux_toolchain/lin64_le/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch32/lin/gcc-arm-linux-gnueabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch32/lin/gcc-arm-none-eabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch64/lin/aarch64-linux/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/aarch64/lin/aarch64-none/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/gnu/armr5/lin/gcc-arm-none-eabi/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/tps/lnx64/cmake-3.3.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vitis/2022.2/aietools/bin:/mnt/nfs/home/youngsok/tools/Xilinx//Vivado/2022.2/bin:/mnt/nfs/home/youngsok/tools/Xilinx//DocNav:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(.venv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(.venv) '
+++ export VIRTUAL_ENV_PROMPT
+++ hash -r
++ taskset -c 0 python tqp/scripts/bench_filter.py
+/mnt/nfs/home/youngsok/tqp-claude/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+elements: 6001215
+{
+ "elements": 6001215,
+ "bitmap_torch": 0.05107138492166996,
+ "bitmap_torchscript": 0.05133562674745917,
+ "python_torch": 39.10843001678586,
+ "python_torchscript": 33.24297437723726
+}
++ python tqp/scripts/loc.py
+{
+ "hash_join": 203,
+ "sort_join": 196,
+ "aggregation_sort_based": 176,
+ "tqp_total": 1923
+}
++ for c in 1 6
++ taskset -c 0-0 .venv-t25/bin/python tqp/scripts/hand_optimized.py --sf 10 --cores 1
+/mnt/nfs/home/youngsok/tqp-claude/tqp/scripts/../tqp/columns.py:170: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  raw = torch.load(cpath)
+q1 torch sf=10 cores=1: 2388.1 ms
+q1 jit sf=10 cores=1: 2569.1 ms
+q1 compile sf=10 cores=1: 1585.5 ms
+q6 torch sf=10 cores=1: 829.6 ms
+q6 jit sf=10 cores=1: 840.3 ms
+q6 compile sf=10 cores=1: 103.8 ms
+q9 torch sf=10 cores=1: 3032.2 ms
+q9 jit sf=10 cores=1: 2947.4 ms
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0] Graph break from `Tensor.item()`, consider setting:
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0]     torch._dynamo.config.capture_scalar_outputs = True
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0] or:
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0]     env TORCHDYNAMO_CAPTURE_SCALAR_OUTPUTS=1
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0] to include these operations in the captured graph.
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0] 
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0] Graph break: from user code at:
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0]   File "/mnt/nfs/home/youngsok/tqp-claude/tqp/scripts/hand_optimized.py", line 84, in q9
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0]     green_by_key = torch.zeros(int(p_partkey.max()) + 1, dtype=torch.bool, device=p_name.device)
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0] 
+W1126 15:36:53.641000 212970 torch/_dynamo/variables/tensor.py:776] [0/0] 
+q9 compile: N/A (BackendCompilerFailed)
+q14 torch sf=10 cores=1: 1369.4 ms
+q14 jit sf=10 cores=1: 1516.3 ms
+q14 compile sf=10 cores=1: 478.8 ms
++ for c in 1 6
++ taskset -c 0-5 .venv-t25/bin/python tqp/scripts/hand_optimized.py --sf 10 --cores 6
+/mnt/nfs/home/youngsok/tqp-claude/tqp/scripts/../tqp/columns.py:170: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  raw = torch.load(cpath)
+q1 torch sf=10 cores=6: 1285.1 ms
+q1 jit sf=10 cores=6: 1350.2 ms
+q1 compile sf=10 cores=6: 1495.0 ms
+q6 torch sf=10 cores=6: 305.0 ms
+q6 jit sf=10 cores=6: 306.6 ms
+q6 compile sf=10 cores=6: 106.6 ms
+q9 torch sf=10 cores=6: 752.8 ms
+q9 jit sf=10 cores=6: 731.1 ms
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0] Graph break from `Tensor.item()`, consider setting:
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0]     torch._dynamo.config.capture_scalar_outputs = True
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0] or:
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0]     env TORCHDYNAMO_CAPTURE_SCALAR_OUTPUTS=1
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0] to include these operations in the captured graph.
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0] 
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0] Graph break: from user code at:
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0]   File "/mnt/nfs/home/youngsok/tqp-claude/tqp/scripts/hand_optimized.py", line 84, in q9
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0]     green_by_key = torch.zeros(int(p_partkey.max()) + 1, dtype=torch.bool, device=p_name.device)
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0] 
+W1126 15:39:08.550000 219437 torch/_dynamo/variables/tensor.py:776] [0/0] 
+q9 compile: N/A (BackendCompilerFailed)
+q14 torch sf=10 cores=6: 455.5 ms
+q14 jit sf=10 cores=6: 516.3 ms
+q14 compile sf=10 cores=6: 479.5 ms
++ for c in 1 6
++ for s in duckdb tqp tqpj
++ taskset -c 0-0 python tqp/scripts/bench_tpch.py --system duckdb --sf 10 --cores 1 --queries 1 6 9 14 --out table3_baselines
+duckdb sf=10 cores=1 Q01: 2376.8 ms
+duckdb sf=10 cores=1 Q06: 229.3 ms
+duckdb sf=10 cores=1 Q09: 2002.5 ms
+duckdb sf=10 cores=1 Q14: 430.1 ms
++ for s in duckdb tqp tqpj
++ taskset -c 0-0 python tqp/scripts/bench_tpch.py --system tqp --sf 10 --cores 1 --queries 1 6 9 14 --out table3_baselines
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/26 15:40:45 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+tqp sf=10 cores=1 Q01: 11302.5 ms
+tqp sf=10 cores=1 Q06: 1499.2 ms
+tqp sf=10 cores=1 Q09: 18321.6 ms
+tqp sf=10 cores=1 Q14: 1292.8 ms
++ for s in duckdb tqp tqpj
++ taskset -c 0-0 python tqp/scripts/bench_tpch.py --system tqpj --sf 10 --cores 1 --queries 1 6 9 14 --out table3_baselines
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/26 15:46:30 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+tqpj sf=10 cores=1 Q01: 10151.0 ms
+tqpj sf=10 cores=1 Q06: 984.4 ms
+tqpj sf=10 cores=1 Q09: 17168.9 ms
+tqpj sf=10 cores=1 Q14: 1053.3 ms
++ for c in 1 6
++ for s in duckdb tqp tqpj
++ taskset -c 0-5 python tqp/scripts/bench_tpch.py --system duckdb --sf 10 --cores 6 --queries 1 6 9 14 --out table3_baselines
+duckdb sf=10 cores=6 Q01: 404.3 ms
+duckdb sf=10 cores=6 Q06: 44.4 ms
+duckdb sf=10 cores=6 Q09: 355.4 ms
+duckdb sf=10 cores=6 Q14: 80.9 ms
++ for s in duckdb tqp tqpj
++ taskset -c 0-5 python tqp/scripts/bench_tpch.py --system tqp --sf 10 --cores 6 --queries 1 6 9 14 --out table3_baselines
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/26 15:52:29 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+tqp sf=10 cores=6 Q01: 5656.5 ms
+tqp sf=10 cores=6 Q06: 1200.9 ms
+tqp sf=10 cores=6 Q09: 10081.4 ms
+tqp sf=10 cores=6 Q14: 1179.8 ms
++ for s in duckdb tqp tqpj
++ taskset -c 0-5 python tqp/scripts/bench_tpch.py --system tqpj --sf 10 --cores 6 --queries 1 6 9 14 --out table3_baselines
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/26 15:55:44 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+tqpj sf=10 cores=6 Q01: 5187.8 ms
+tqpj sf=10 cores=6 Q06: 662.4 ms
+tqpj sf=10 cores=6 Q09: 9749.1 ms
+tqpj sf=10 cores=6 Q14: 870.3 ms
++ taskset -c 0-5 python tqp/scripts/breakdown.py --sf 10 --cores 6
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/26 15:59:01 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+/mnt/nfs/home/youngsok/tqp-claude/tqp/scripts/../tqp/columns.py:121: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(s.to_numpy(dtype=np.float64))
+Q1: exec 5.660s conv 16.482s compile 0.069+0.003s | masked_select 28%, scatter_add 26%, indexing 17%, sort 16%, mul 3%, functional.unique_consecutive 3%
+Q2: exec 1.415s conv 0.748s compile 0.145+0.010s | masked_select 52%, indexing 13%, sort 10%, functional.unique 9%, sum 3%, remainder 2%
+Q6: exec 1.181s conv 7.577s compile 0.061+0.002s | masked_select 90%, logical_and 3%, lt 2%, ge 2%, le 1%, ones 1%
+Q9: exec 10.317s conv 2.397s compile 0.099+0.009s | masked_select 49%, functional.unique_consecutive 19%, indexing 12%, sort 5%, cumsum 4%, functional.unique 2%
+Q14: exec 1.166s conv 7.899s compile 0.072+0.003s | masked_select 89%, indexing 2%, sort 2%, logical_and 1%, lt 1%, ge 1%
+Q18: exec 4.425s conv 2.151s compile 0.090+0.010s | sort 41%, masked_select 27%, functional.unique_consecutive 13%, indexing 10%, scatter_add 3%, cumsum 2%
++ for c in 1 6
++ taskset -c 0-0 python tqp/scripts/prediction_query.py --sf 10 --cores 1
+duckdb+sklearn cores=1: 2.380s rows=450780
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/26 16:04:27 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+tqp cores=1: 18.251s
+mllib training 99.85086131095886
+spark+mllib cores=1: 21.029s
++ for c in 1 6
++ taskset -c 0-5 python tqp/scripts/prediction_query.py --sf 10 --cores 6
+duckdb+sklearn cores=6: 2.128s rows=450780
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/26 16:15:15 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+tqp cores=6: 4.751s
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by org.apache.spark.util.SizeEstimator$ (file:/mnt/nfs/home/youngsok/tqp-claude/.venv/lib/python3.12/site-packages/pyspark/jars/spark-core_2.12-3.5.3.jar) to field java.math.BigInteger.mag
+WARNING: Please consider reporting this to the maintainers of org.apache.spark.util.SizeEstimator$
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+spark+mllib cores=6: 21.753s

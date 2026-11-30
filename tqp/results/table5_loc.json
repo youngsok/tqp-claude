@@ -1,0 +1,6 @@
+{
+ "hash_join": 203,
+ "sort_join": 196,
+ "aggregation_sort_based": 176,
+ "tqp_total": 1923
+}
