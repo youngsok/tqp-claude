@@ -17,4 +17,4 @@ The TQP++ reproduction, built on top of this code, is at https://github.com/youn
 
 ## License
 
-BSD 3-Clause; see [`LICENSE`](LICENSE).
+BSD 3-Clause, Copyright (c) 2026, the HPCP Lab. at Yonsei University; see [`LICENSE`](LICENSE).
