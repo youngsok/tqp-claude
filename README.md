@@ -14,3 +14,7 @@ machine's gcc 9 cannot build PyTorch 2.9's C++20 Inductor code. The measurements
 (AMD EPYC 7513), so the paper's GPU experiments are not reproduced.
 
 The TQP++ reproduction, built on top of this code, is at https://github.com/youngsok/tqpp-claude.
+
+## License
+
+BSD 3-Clause; see [`LICENSE`](LICENSE).
